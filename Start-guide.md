@@ -10,3 +10,9 @@
 
 1. Fix all issues in `flutter doctor`
 1. Connect a mobile device to computer (in USB debugging mode; you can see your devices in `flutter devices`) and run `flutter run`
+
+# Cool tools
+
+- Screen sharing https://github.com/Genymobile/scrcpy
+
+Running from WSL2 with `cmd.exe /c scrcpy --window-title 'Yolo' --always-on-top`
