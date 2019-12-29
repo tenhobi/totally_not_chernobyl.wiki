@@ -15,4 +15,16 @@
 
 - Screen sharing https://github.com/Genymobile/scrcpy
 
-Run `scrcpy --window-title 'Totally Not Chernobyl' --always-on-top` or for wireless run `scrcpy --window-title 'Totally Not Chernobyl' --always-on-top --bit-rate 2M --max-size 800`. (Run with `cmd.exe /c [command]` from WSL2.)
+Run 
+
+```
+scrcpy --window-title 'Totally Not Chernobyl' --always-on-top
+``` 
+
+or for wireless run 
+
+```
+scrcpy --window-title 'Totally Not Chernobyl' --always-on-top --bit-rate 2M --max-size 800
+```
+
+In WSL2 run with `cmd.exe /c [command]`.
